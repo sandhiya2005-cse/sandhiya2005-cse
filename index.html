@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sandhiya A | Full Stack Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#090b14;--panel:#121627;--ink:#e6edf7;--dim:#9aa6bd;--line:#252c47;--key:#b99cf0;--str:#7fd4e6}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 'JetBrains Mono',monospace}
+nav{position:sticky;top:0;display:flex;overflow-x:auto;background:var(--bg);border-bottom:1px solid var(--line)}
+nav a{padding:12px 18px;border-right:1px solid var(--line);text-decoration:none;color:var(--dim)}
+nav a:hover,nav a:focus{background:var(--panel);color:var(--ink)}
+main{max-width:760px;margin:auto;padding:32px 20px}
+h1{font-size:clamp(2rem,8vw,3.5rem);color:var(--str);margin:0;line-height:1.2}
+h2{font-size:1.2rem;color:var(--key);margin:56px 0 16px;scroll-margin-top:60px}
+h3{font-size:1rem;margin:0;color:var(--str)}
+a{color:var(--key)}.links a{display:inline-block;margin-right:20px}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px;overflow-x:auto}
+pre i{color:var(--str);font-style:normal}pre b{color:var(--key)}
+article{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--key);border-radius:8px;padding:18px;margin-bottom:16px}
+article p{margin:6px 0 0}
+.scene{perspective:700px;height:200px;display:grid;place-items:center}
+.cube{width:120px;height:120px;position:relative;transform-style:preserve-3d;transform:rotateX(-20deg) rotateY(35deg);animation:spin 14s linear infinite}
+.cube span{position:absolute;inset:0;display:grid;place-items:center;border:2px solid var(--str);background:#121627d9;font-weight:700}
+.cube span:nth-child(1){transform:translateZ(60px)}.cube span:nth-child(2){transform:rotateY(90deg) translateZ(60px)}.cube span:nth-child(3){transform:rotateY(180deg) translateZ(60px)}.cube span:nth-child(4){transform:rotateY(-90deg) translateZ(60px)}.cube span:nth-child(5){transform:rotateX(90deg) translateZ(60px)}.cube span:nth-child(6){transform:rotateX(-90deg) translateZ(60px)}
+@keyframes spin{to{transform:rotateX(-20deg) rotateY(395deg)}}
+article,pre{box-shadow:8px 10px 0 #c5cddb;transition:transform .15s}
+@media(prefers-reduced-motion:reduce){.cube{animation:none}article{transition:none}}
+h1,h2{text-shadow:0 0 6px #22e4ff44}
+article,pre,.cube span{border-color:var(--str);box-shadow:0 0 6px #22e4ff33}
+article{border-left-color:var(--key)}
+nav{border-bottom:2px solid var(--key);box-shadow:0 0 6px #c77dff44}
+</style>
+</head>
+<body><nav><a href="#top">about.py</a><a href="#projects">projects/</a><a href="#skills">skills.json</a><a href="#experience">experience.log</a></nav><main id="top">
+<h1>Sandhiya A</h1>
+<pre><b>class</b> Developer:
+    role = <i>"Full Stack + AI/ML"</i>
+    stack = [<i>"Python"</i>, <i>"React"</i>, <i>"Flask"</i>]
+    open_to = <i>"Internships"</i></pre>
+<p>Full stack developer and AI/ML enthusiast. I’m a final-year Computer Science student looking for a software or full stack developer internship.</p>
+<p class="links"><a href="mailto:sandhiyaa120@gmail.com">Email me</a><a href="https://github.com/sandhiya2005-cse">GitHub</a><a href="https://linkedin.com/in/sandhiya-a-a49833346">LinkedIn</a></p>
+
+<div class="scene" aria-hidden="true"><div class="cube"><span>Python</span><span>React</span><span>Flask</span><span>Java</span><span>SQL</span><span>AI/ML</span></div></div>
+<h2 id="projects">Projects</h2>
+<article><h3>Fake News Detection System</h3><p>A deep learning text classifier using TF-IDF, tested on 40,000+ articles and served through a REST API. It reached a 91%+ F1-score.</p></article>
+<article><h3>Student Management &amp; Analytics</h3><p>K-Means groups 500+ students by attendance and engagement to spot those at risk, cutting manual reporting by about 40%. Built with Flask and MySQL.</p></article>
+<article><h3>Flow-EPL approval automation</h3><p>An Odoo module that turns a three-stage manual approval into one automated step. A hackathon prototype using Python, XML and PostgreSQL.</p></article>
+
+<h2 id="skills">Skills</h2>
+<p><strong>Languages:</strong> Python, Java, C, JavaScript<br>
+<strong>Web:</strong> HTML, CSS, React.js, Flask, REST APIs<br>
+<strong>Data:</strong> MySQL, PostgreSQL, Supabase<br>
+<strong>AI/ML:</strong> Deep learning, NLP, data science, scikit-learn, K-Means<br>
+<strong>Tools:</strong> Git, GitHub, VS Code, Postman</p>
+
+<h2 id="experience">Experience and education</h2>
+<p><strong>Guest Lecturer, Web Development</strong>, Codebind Technologies (June 2024, 1 month). Taught HTML, CSS and JavaScript with 4 mini-projects.</p>
+<p><strong>B.E. Computer Science and Engineering</strong>, University College of Engineering, Kanchipuram. CGPA 8.08/10, expected May 2027.</p>
+
+<h2>Achievements</h2>
+<ul>
+<li>Project Expo Winner, Kings College of Engineering Symposium</li>
+<li>Hackathons: Odoo (Karpagam), Rush Hour (Saveetha), XENIX (Mahendra)</li>
+<li>Short courses: Embedded Systems &amp; IoT (IIT Madras), Quantum Cryptography (Anna University)</li>
+</ul>
+</main><script>
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('article').forEach(c=>{
+c.onpointermove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(600px) rotateX(${-y*10}deg) rotateY(${x*10}deg)`};
+c.onpointerleave=c.onpointercancel=()=>c.style.transform=''});
+</script>
+</body>
+</html>
